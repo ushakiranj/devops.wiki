@@ -1,4 +1,4 @@
-[Computer Networks](https://github.com/ushakiranj/devops/wiki/ComputerNetworks)
+[Computer Networks](https://github.com/ushakiranj/devops/wiki/Networks)
 
 [Security](https://github.com/ushakiranj/devops/wiki/Security)
 
@@ -6,6 +6,6 @@
 
 [OnPrem](https://github.com/ushakiranj/devops/wiki/OnPrem)
 
-[Cloud Automation Tools](https://github.com/ushakiranj/devops/wiki/CloudAutomationTools)
+[Cloud Automation Tools](https://github.com/ushakiranj/devops/wiki/Tools)
 
 

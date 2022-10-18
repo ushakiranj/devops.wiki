@@ -15,7 +15,7 @@
 
        `openssl genrsa -aes256 -out private.pem`
 
-       **Note:** pem is a file extension, used to store certificates or public/private keys.
+       **Note:** pem is a file extension, used to store certificates or public/private key pair.
 
     4. To generate public key from an encrypted pem file:
   

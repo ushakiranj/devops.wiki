@@ -7,9 +7,5 @@
 [OnPrem](https://github.com/ushakiranj/devops/wiki/OnPrem)
 
 [Cloud Automation Tools](https://github.com/ushakiranj/devops/wiki/CloudAutomationTools)
-  * Git
-  * Terraform
-  * Packer
-  * Ansible
-  * Kubernetes
+
 

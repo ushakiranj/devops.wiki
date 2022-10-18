@@ -1,4 +1,4 @@
-* Computer Networks
+[Computer Networks](https://github.com/ushakiranj/devops/wiki/ComputerNetworks)
 * Security
   * Encryption
   * Certificates

@@ -1,7 +1,7 @@
 # Security
 
   * Encryption
-  * Certificates
+  * SSL Certificates
 
     1. To generate a RSA private key:
 

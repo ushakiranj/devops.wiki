@@ -1,5 +1,6 @@
 # SSL Certificates
-      
+
+**Signature Process**
 Certificate -> Hash -> Encrypt the hash using private key
     
 Chain of trust between root CA, intermediate CA and end user CA is due to certificate signing process.

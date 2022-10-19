@@ -1,6 +1,8 @@
-# SSL Certificates
+# Certificates
 
-Certificates are used to establish trust between webserver and web browser.
+Certificates are used to establish trust between webserver and web browser. 
+
+And, Certificates are independent of protocol (i..e, SSL, TLS) used for encryption while using HTTPS.
 
 **Signature Process**
 

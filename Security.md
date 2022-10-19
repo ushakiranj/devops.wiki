@@ -41,5 +41,11 @@ Certificate -> Hash -> Encrypt the hash using private key
 
 Certificates are independent of encryption protocol (i..e, SSL, TLS) used. This protocol for encryption is configured to web server.
 
-While HTTPs, TLS is used for encryption instead RSA and recommended HTTPS encryption protocol is TLS 1.2/TLS 1.3.
+While HTTPs, TLS is used for encryption **instead RSA** and recommended HTTPS encryption protocol is TLS 1.2/TLS 1.3.
+
+With RSA encryption an user can send data to the webserver/owner by encrypting the data with public key of the webserver/owner, which in turn is decrypted by owner using private key of the owner. Similarly, for webserver to communicate encrypted data to user client, data need to be encrypted with public key of client, so the data can be decrypted by clients private key. This, need for RSA key pairs on both sides of the communication makes, this encryption mechanism obsolete for HTTPs communications.
+
+
+
+
 

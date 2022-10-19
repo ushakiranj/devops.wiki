@@ -1,5 +1,7 @@
 # SSL Certificates
 
+Certificates are used to establish trust between webserver and web browser.
+
 **Signature Process**
 
 Certificate -> Hash -> Encrypt the hash using private key

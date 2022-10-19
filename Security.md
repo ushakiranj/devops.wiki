@@ -14,10 +14,6 @@ Once the certificates are available to the browser, the verification process sta
 
 Since, the end user certificate is signed by the intermediate certificate private key. And based on the issuer information of end user certificate and owner information of intermediate certificate, browser verify the signature using public key extracted from intermediate certificate. 
 
-**SSL/TLS**
-
-Certificates are independent of protocol (i..e, SSL, TLS) used for encryption while using HTTPS.
-
 **Signature Process**
 
 Certificate -> Hash -> Encrypt the hash using private key
@@ -40,4 +36,10 @@ Certificate -> Hash -> Encrypt the hash using private key
 **Public key from an encrypted pem file:**
 ***
        openssl rsa -in private.pem -outform PEM -pubout -out public.pem
+
+## SSL/TLS
+
+Certificates are independent of encryption protocol (i..e, SSL, TLS) used. This protocol for encryption is configured to web server.
+
+While HTTPs, TLS is used for encryption instead RSA and recommended HTTPS encryption protocol is TLS 1.2/TLS 1.3.
 

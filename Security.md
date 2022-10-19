@@ -65,13 +65,14 @@ When TCP connection establishes between web client and web server, TLS session s
 `* Hashing protocol i..,e SHA / MD5`
 
 **TLS Communication Between Web browser and Web Server:**
-Client Hello -> Server Hello -> Certificate -> Certificate Status, Server Hello Done -> Client Key Exchange, Encrypted Handshake Message
+
 1. Web browser sends list of Cipher suites supported on web browser to web server.
-2. Web server chooses one of the cipher suites supported by web browser.
-3. Web server also sends end user and intermediate certificates to web browser.
-4. Web browser validates the certificates received from web server.
-5. Web browser sending algorithm used for encryption and also a encrypted handshake.
-6. 
+2. Web server chooses one of the cipher suites provided and confirms the web browser.
+3. Web server also sends end user and intermediate certificates to the web browser, which are validated on web browser (This mean web browser has authenticated web server).
+5. Using Diffie Hellman algorithm, symmetric secret keys are created on both web browser and web server. So, encrypted data exchange can start between web browser and server.
+
+6. Web browser also send couple of encrypted application data messages.
+7. 
 
 
 

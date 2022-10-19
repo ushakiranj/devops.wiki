@@ -45,6 +45,7 @@ While HTTPs, TLS is used for encryption **instead RSA** and recommended HTTPS en
 
 With RSA encryption an user can send data to the webserver/owner by encrypting the data with public key of the webserver/owner, which in turn is decrypted by owner using private key of the owner. Similarly, for webserver to communicate encrypted data to user client, data need to be encrypted with public key of client, so the data can be decrypted by clients private key. This, need for RSA key pairs on both sides of the communication makes, this encryption mechanism obsolete for HTTPs communications.
 
+![image](https://user-images.githubusercontent.com/65536784/196698686-8a4cec3b-2b5c-4157-8741-c65fb025fd73.png)
 
 
 

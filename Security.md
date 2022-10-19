@@ -1,6 +1,6 @@
 ## RSA Encryption
 
-An user can send data to the webserver/owner by encrypting the data with public key of the webserver/owner, which in turn is decrypted by owner using private key of the owner. Similarly, for webserver to communicate encrypted data to user client, data need to be encrypted with public key of client, so the data can be decrypted by clients private key. This, need for RSA key pairs on both sides of the communication makes, this encryption mechanism obsolete for HTTPs communications.
+An user can send data to the webserver/owner by encrypting the data with public key of the webserver/owner, which in turn is decrypted by owner using private key of the owner. Similarly, webserver can send data to client encrypted with public key of client, so the data can be decrypted by client's private key. This, need for RSA key pairs on both sides of the communication makes, this encryption mechanism obsolete for HTTPs communications.
 
 ![image](https://user-images.githubusercontent.com/65536784/196698686-8a4cec3b-2b5c-4157-8741-c65fb025fd73.png)
 
@@ -23,7 +23,7 @@ An user can send data to the webserver/owner by encrypting the data with public 
 ***
        openssl rsa -in private.pem -outform PEM -pubout -out public.pem
 
-# Certificates
+## Certificates
 
 Certificates are used to establish trust between webserver and web browser. This trust is due to the root certificates on every operating system. Since the root certificates are trusted by OS, intermediate certificates signed by root certificates public key are trusted too. 
     
@@ -41,16 +41,37 @@ Since, the end user certificate is signed by the intermediate certificate privat
 
 ## Certificate Signing
 
-Certificate -> Hash -> Encrypt the hash using private key
-
+Certificate -> Hash -> Encrypt the hash using RSA private key
 
 ## SSL/TLS
 
-Certificates are independent of encryption protocol (i..e, SSL, TLS) used. This protocol for encryption is configured to web server.
+Certificates are independent of encryption protocol (i..e, SSL, TLS) used. 
 
-While HTTPs, TLS is used for encryption **instead RSA** and recommended HTTPS encryption protocol is TLS 1.2/TLS 1.3.
+TLS is used as encryption protocol for HTTPS communication instead RSA. 
+
+**Note:** Recommended HTTPS encryption protocol is TLS 1.2/TLS 1.3. Always, encryption protocol is configured to the web server.
+
+When TCP connection establishes between web client and web server, TLS session starts establishing as detailed below.
+
+![image](https://user-images.githubusercontent.com/65536784/196705625-d7ae1cef-82ce-484f-b01b-34351da246ab.png)
 
 
+`### Cipher Suite:`
+
+`* Algorithm for secure key creation. Usually, Diffie Hellman algorithm.`
+
+`* Algorithm for encryption/decryption.`
+
+`* Hashing protocol i..,e SHA / MD5`
+
+**TLS Communication Between Web browser and Web Server:**
+Client Hello -> Server Hello -> Certificate -> Certificate Status, Server Hello Done -> Client Key Exchange, Encrypted Handshake Message
+1. Web browser sends list of Cipher suites supported on web browser to web server.
+2. Web server chooses one of the cipher suites supported by web browser.
+3. Web server also sends end user and intermediate certificates to web browser.
+4. Web browser validates the certificates received from web server.
+5. Web browser sending algorithm used for encryption and also a encrypted handshake.
+6. 
 
 
 

@@ -1,12 +1,6 @@
 # Certificates
 
-Certificates are used to establish trust between webserver and web browser. 
-
-And, Certificates are independent of protocol (i..e, SSL, TLS) used for encryption while using HTTPS.
-
-**Signature Process**
-
-Certificate -> Hash -> Encrypt the hash using private key
+Certificates are used to establish trust between webserver and web browser. This trust is achieved due to the root certificates copied to every operating system. Since the root certificates are trusted by OS, intermediate certificates signed by root certificates public key are trusted too. 
     
 Chain of trust between root CA, intermediate CA and end user CA is due to certificate signing process.
 
@@ -18,24 +12,32 @@ Chain of trust between root CA, intermediate CA and end user CA is due to certif
 When a HTTPs request is sent, webserver will send end user certificate (i..e, domain specific) and intermediate CA certificate to the browser. 
 Once the certificates are available to the browser, the verification process starts at the client.
 
-Since, the end user CA is singed by the intermediate CA private key and based on the issuer information of end user certificate and owner 
-information of intermediate CA browser verify the signature using public key extracted from intermediate CA. 
+Since, the end user certificate is signed by the intermediate certificate private key. And based on the issuer information of end user certificate and owner information of intermediate certificate, browser verify the signature using public key extracted from intermediate certificate. 
 
-**To generate a RSA private key:**
+**SSL/TLS**
+
+Certificates are independent of protocol (i..e, SSL, TLS) used for encryption while using HTTPS.
+
+**Signature Process**
+
+Certificate -> Hash -> Encrypt the hash using private key
+
+## Certificates Generation
+**RSA private key:**
 ***
        openssl genrsa
 
-**To generate an encrypted RSA private key:**
+**Encrypted RSA private key:**
 ***       
        openssl genrsa -aes256
 
-**To generate an encrypted RSA private key to a file:**
+**Encrypted RSA private key to a file:**
 
 **Note:** pem is a file extension, used to store certificates or public/private key pair.
 ***
        openssl genrsa -aes256 -out private.pem
 
-**To generate public key from an encrypted pem file:**
+**Public key from an encrypted pem file:**
 ***
        openssl rsa -in private.pem -outform PEM -pubout -out public.pem
 

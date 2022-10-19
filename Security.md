@@ -2,7 +2,7 @@
 
 Certificates are used to establish trust between webserver and web browser. This trust is due to the root certificates on every operating system. Since the root certificates are trusted by OS, intermediate certificates signed by root certificates public key are trusted too. 
     
-Chain of trust between root CA, intermediate CA and end user CA is due to certificate signing process.
+Chain of trust between root, intermediate and end user certificate is due to certificate signing process.
 
 1. Root CA is always a self signed certificate.
 2. Intermediate CA is signed by root CA using root CA private key. 

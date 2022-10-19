@@ -1,6 +1,6 @@
 # Certificates
 
-Certificates are used to establish trust between webserver and web browser. This trust is achieved due to the root certificates copied to every operating system. Since the root certificates are trusted by OS, intermediate certificates signed by root certificates public key are trusted too. 
+Certificates are used to establish trust between webserver and web browser. This trust is due to the root certificates on every operating system. Since the root certificates are trusted by OS, intermediate certificates signed by root certificates public key are trusted too. 
     
 Chain of trust between root CA, intermediate CA and end user CA is due to certificate signing process.
 

@@ -68,7 +68,7 @@ When TCP connection establishes between web client and web server, TLS session s
 
 1. Web browser sends list of Cipher suites supported on web browser to web server.
 2. Web server chooses one of the cipher suites provided and confirms the web browser.
-3. Web server also sends end user and intermediate certificates to the web browser, which are validated on web browser (This mean web browser has authenticated web server).
+3. Web server also sends end user and intermediate certificates to the web browser, which are validated/authenticated on web browser.
 5. Using Diffie Hellman algorithm, same symmetric secret keys can be created on insecure public connections both on web browser and web server. So, encrypted data exchange can start between web browser and server.
  
 

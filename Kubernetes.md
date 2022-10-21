@@ -20,22 +20,33 @@
 ## Etcd volume store
    This is key value datastore, which kube api server uses to maintain the state of pods.
 
+## Kubectl
+K8S cluster can be accessed using kubectl cli. Install **kubectl** on deployment machine using below instructions:
+
+**Documentation Reference:**
+https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/
+
+`curl -LO "[https://dl.k8s.io/release/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl](https://dl.k8s.io/release/$(curl%20-L%20-s%20https:/dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl)"`
+
+`chmod +x kubectl`
+
+`mv kubectl /usr/local/bin/kubectl`
+
+`kubectl --help`
+
 ## K8S Cluster
 Kubernetes cluster can be created using either kubeadm or kops.
 
-K8S cluster can be accessed using kubectl.
-### Kubectl
-
-***
-
-curl -LO "[https://dl.k8s.io/release/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl](https://dl.k8s.io/release/$(curl%20-L%20-s%20https:/dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl)"
-
-chmod +x kubectl
-
-mv kubectl /usr/local/bin/kubectl
-***
-
 ### Kops
+For creating K8s cluster using kops. Install **kops ** on deployment machine.
+
+**Reference Documentation:** https://kubernetes.io/docs/setup/production-environment/tools/kops/
+
+`curl -LO https://github.com/kubernetes/kops/releases/download/$(curl -s https://api.github.com/repos/kubernetes/kops/releases/latest | grep tag_name | cut -d '"' -f 4)/kops-linux-amd64`
+
+`chmod +x kops-linux-amd64`
+
+`sudo mv kops-linux-amd64 /usr/local/bin/kops`
 
 ## Kubernetes Objects
 ### Pod

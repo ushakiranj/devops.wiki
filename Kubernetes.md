@@ -41,6 +41,8 @@ https://github.com/ushakiranj/devops/wiki/Kubectl-Cheat-Sheet
 ## Cluster
 Kubernetes cluster can be created using either kubeadm or kops.
 
+![image](https://user-images.githubusercontent.com/65536784/197227503-07281012-e233-4b0b-b5f5-4e7547459734.png)
+
 ### Kops
 For creating K8s cluster using kops. Install **kops** on deployment machine.
 

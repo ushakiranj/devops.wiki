@@ -54,9 +54,12 @@ For creating K8s cluster using kops. Install **kops** on deployment machine.
 
 `kops --help`
 
+**Note:** When cluster is created, <HOME>/.kube/config is also created. Kubectl uses this configuration to connect cluster. This config file contain user/kubeapi server/ssh keys information.
+ 
+
 ### Cheat Sheet
 
-kubectl get nodes
+
 
 
 **Create**

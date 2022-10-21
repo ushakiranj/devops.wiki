@@ -36,6 +36,7 @@ https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/
 
 ### Cheat Sheet
 
+https://github.com/ushakiranj/devops/wiki/Kubectl-Cheat-Sheet
 
 ## Cluster
 Kubernetes cluster can be created using either kubeadm or kops.

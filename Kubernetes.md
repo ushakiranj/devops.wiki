@@ -34,10 +34,10 @@ https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/
 
 `kubectl --help`
 
-### Kubectl Cheat Sheet
+### Cheat Sheet
 
 
-## K8S Cluster
+## Cluster
 Kubernetes cluster can be created using either kubeadm or kops.
 
 ### Kops
@@ -53,14 +53,38 @@ For creating K8s cluster using kops. Install **kops** on deployment machine.
 
 `kops --help`
 
-### Kops Cheat Sheet
+### Cheat Sheet
+
+kubectl get nodes
+
 
 **Create**
+This will only create cluster configuration to the s3 bucket. So, 
+
+kops create cluster --name=kubeplatform.domain.com --dns-zone=kubeplatform.domain.com \
+
+--zones=us-east-2a,us-east-2b --state=s3://bucketname \
+
+--node-count=2 --node-size=t3.small --node-volume-size=8 \
+
+--master-size=t3.medium --master-volume-size=8
+
+***
+
+`kops update cluster --name=kubeplatform.domain.com --state=s3://bucketname --yes --admin`
+
+**Validate**
+
+`kops validate cluster --state=s3://bucketname --yes --admin`
 
 **Update**
 
+`kops update cluster --name=kubeplatform.domain.com --state=s3://bucketname --yes`
+
 **Delete**
- 
+
+`kops delete cluster --name=kubeplatform.domain.com --state=s3://bucketname --yes`
+
 ## Kubernetes Objects
 ### Pod
 Pods are like VMs, which give resources (like cpu, ram, network, storage etc) to the container.

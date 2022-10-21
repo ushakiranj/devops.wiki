@@ -38,7 +38,7 @@ https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/
 Kubernetes cluster can be created using either kubeadm or kops.
 
 ### Kops
-For creating K8s cluster using kops. Install **kops ** on deployment machine.
+For creating K8s cluster using kops. Install **kops** on deployment machine.
 
 **Reference Documentation:** https://kubernetes.io/docs/setup/production-environment/tools/kops/
 
@@ -48,6 +48,7 @@ For creating K8s cluster using kops. Install **kops ** on deployment machine.
 
 `sudo mv kops-linux-amd64 /usr/local/bin/kops`
 
+`kops --help`
 ## Kubernetes Objects
 ### Pod
 Pods are like VMs, which give resources (like cpu, ram, network, storage etc) to the container.

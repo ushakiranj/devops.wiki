@@ -1,0 +1,47 @@
+# Kubernetes
+
+![image](https://user-images.githubusercontent.com/65536784/197196661-9a05ab9e-4af0-4be2-ae50-6b62a9c374bc.png)
+
+## K8s Master Components
+* Kube Api
+  This acts as interface for all incoming/outgoing requests to K8s.
+* Schedular
+  This take cares of deciding node for creating k8s resources.
+* Controller Manager
+  This take care of autoscaling of worker nodes, pods etc.
+
+## K8s Worker Components
+* Kublet
+  This agent take cares of downloading the image and creating the pods.
+* Proxy
+  This take cares of creating network to pods to communicate each other or with internet.
+* Docker
+ 
+## Etcd volume store
+   This is key value datastore, which kube api server uses to maintain the state of pods.
+
+## K8S Cluster
+Kubernetes cluster can be created using either kubeadm or kops.
+
+K8S cluster can be accessed using kubectl.
+### Kubectl
+
+***
+
+curl -LO "[https://dl.k8s.io/release/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl](https://dl.k8s.io/release/$(curl%20-L%20-s%20https:/dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl)"
+
+chmod +x kubectl
+
+mv kubectl /usr/local/bin/kubectl
+***
+
+### Kops
+
+## Kubernetes Objects
+### Pod
+Pods are like VMs, which give resources (like cpu, ram, network, storage etc) to the container.
+
+Pods inside the nodes communicate using overlay network (like VPC). Its like a giant network for all the nodes and a private network like subnet is created for the pods inside the node. So, pods within node can communicate each other using a bridge (acting like switch) and pods outside the node are communicated using wg (acting like a router).
+
+![image](https://user-images.githubusercontent.com/65536784/197198935-8d54550d-0489-48d1-a81a-be94103d173b.png)
+

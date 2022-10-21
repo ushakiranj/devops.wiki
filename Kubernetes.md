@@ -59,7 +59,7 @@ kubectl get nodes
 
 
 **Create**
-This will only create cluster configuration to the s3 bucket. So, 
+This will create cluster configuration to the s3 bucket.
 
 kops create cluster --name=kubeplatform.domain.com --dns-zone=kubeplatform.domain.com \
 

@@ -34,16 +34,17 @@ To see all k8s objects on cluster:
 
 To see all pods on a namespace:
 
-kubectl get pod -n platform-project
+`kubectl get pod -n platform-project`
 
 To create 'nginx' pod with 'nginx1' name:
 
-kubectl run nginx1 --image=nginx -n platform-project
+`kubectl run nginx1 --image=nginx -n platform-project`
 
 ### Service
 
 To see all service objects in 'platform-project' namespace:
-kubectl get svc -n platform-project
+
+`kubectl get svc -n platform-project`
 
 ### Replicaset
 

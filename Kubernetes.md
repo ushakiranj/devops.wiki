@@ -93,3 +93,21 @@ Pods inside the nodes communicate using overlay network (like VPC). Its like a g
 
 ![image](https://user-images.githubusercontent.com/65536784/197198935-8d54550d-0489-48d1-a81a-be94103d173b.png)
 
+### Service
+To create a static endpoint for pod.
+
+
+### Replicaset
+To create cluster/replica of pods.
+
+### Deployment
+
+### Configmap
+To store configuration/variables.
+
+### Secret
+To store configuration/variables encrypted.
+
+### Volumes
+Permanent storage like Elastic Block Storage (EBS).
+

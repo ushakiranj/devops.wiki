@@ -54,16 +54,13 @@ For creating K8s cluster using kops. Install **kops** on deployment machine.
 
 `kops --help`
 
-**Note:** When cluster is created, <HOME>/.kube/config is also created. Kubectl uses this configuration to connect cluster. This config file contain user/kubeapi server/ssh keys information.
+**Note:** When cluster is created, <HOME>/.kube/config is also created. Kubectl uses this configuration to connect cluster. This config file contain user/kubeapi server/certificate/ssh keys information.
  
-
 ### Cheat Sheet
 
 
-
-
 **Create**
-This will create cluster configuration to the s3 bucket.
+This will create cluster configuration to the s3 bucket and master node DNS records to Route53 DNS.
 
 kops create cluster --name=kubeplatform.domain.com --dns-zone=kubeplatform.domain.com \
 

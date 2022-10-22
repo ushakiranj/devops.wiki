@@ -129,6 +129,10 @@ Deployment -> Replicaset -> Pod
 ### Configmap
 To store configuration/variables.
 
+Variables in config map can be accessed by pod using below:
+
+![image](https://user-images.githubusercontent.com/65536784/197351003-f2fc1298-6f05-4729-8cdb-af46c64ae0eb.png)
+
 ### Secret
 To store configuration/variables encrypted.
 

@@ -98,6 +98,29 @@ To delete a replicaset:
 
 ### Deployment
 
+To see deployment objects:
+
+`kubectl get deploy -n platform-project`
+
+To see details of the deployment:
+
+`kubectl describe deploy deploy-name`
+
+To see to history of deployments:
+
+`kubectl rollout history deploy deploy-name`
+
+To rollback deployment to previous version:
+
+`kubectl rollout undo deploy deploy-name` 
+
+To rollback deployment to particular version:
+
+`kubectl rollout undo deploy deploy-name --to-revision=2`
+
+To delete the deployment:
+
+`kubectl delete deploy deploy-name`
 
 ### ConfigMap
 

@@ -48,6 +48,10 @@ To create 'nginx' pod with 'nginx1' name:
 
 `kubectl run nginx1 --image=nginx -n platform-project`
 
+To access containers inside pod:
+
+`kubectl exec --stdin --tty pod-name -- /bin/sh`
+
 To see all pods on a namespace:
 
 `kubectl get pod -n platform-project`
@@ -124,6 +128,28 @@ To delete the deployment:
 
 ### ConfigMap
 
+To create configmap with 2 variables:
+
+`kubectl create configmap cm-name --from-literal=MYSQL_ROOT_PASSWORD=fsdf452345 --from-literal=MYSQL_DATABASE=accounts`
+
+To see details of configmap:
+
+`kubectl describe cm cm-name` 
+
+`kubectl get cm cm-name -o yaml`
+
+To delete configmap object:
+
+`kubectl delete cm cm-name`
+
 ### Secret
+
+To encode a string with base64:
+
+`echo -n "secretpass" | base64`
+
+To decode the encoded string:
+
+`echo -n "wer4556545345==" | base64 --decode`
 
 ### Ingress

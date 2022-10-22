@@ -18,10 +18,11 @@ To see detailed information of a node:
 
 To create k8s object using definition file:
 
-kubectl create -f temp/pod.yml
+`kubectl create -f temp/pod.yml`
 
 To edit k8s object using definition file:
-kubectl apply -f temp/pod.yml
+
+`kubectl apply -f temp/pod.yml`
 
 ### Namespace 
 
@@ -81,7 +82,22 @@ To delete a service:
 
 ### Replicaset
 
+To see all replicaset objects in 'platform-project' namespace:
+
+`kubectl get rs -n platform-project`
+
+To see detailed information of the replicaset:
+
+`kubectl get rs -o yaml`
+
+`kubectl describe rs rs-name`
+
+To delete a replicaset:
+
+`kubectl delete rs rs-name`
+
 ### Deployment
+
 
 ### ConfigMap
 

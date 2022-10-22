@@ -12,6 +12,14 @@ To get all nodes of a cluster that is the current-context (kubeconfig file):
 
 `kubectl get nodes`
 
+To see detailed information of a node:
+
+`kubectl describe node <node-name>`
+
+To create k8s object using definition file:
+
+kubectl create -f temp/pod.yml
+
 ### Namespace 
 
 To get all namespaces on cluster:
@@ -39,6 +47,19 @@ To see all pods on a namespace:
 To create 'nginx' pod with 'nginx1' name:
 
 `kubectl run nginx1 --image=nginx -n platform-project`
+
+To know detail information of the pod:
+
+`kubectl get pod pod-name -o yaml`
+
+`kubectl describe pod pod-name`
+
+`kubectl logs pod pod-name`
+
+To delete a pod:
+
+`kubectl delete pod pod-name` 
+
 
 ### Service
 

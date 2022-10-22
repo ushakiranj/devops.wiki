@@ -99,6 +99,8 @@ Pods inside the nodes communicate using overlay network (like VPC). Its like a g
 ### Service
 Pods are mortal i..e, removed/recreated. So, IP address assigned to POD is not reliable. So, we need a static endpoint to access pods.
 
+![image](https://user-images.githubusercontent.com/65536784/197336758-6bc797fe-9be5-4d8c-876f-21af56372f32.png)
+
 Service object is of 3 types:
  1. NodePort
  2. ClusterIP

@@ -106,20 +106,22 @@ Service object is of 3 types:
  2. ClusterIP
  3. LoadBalancer
 
-NodePort is similar to port forwarding and is not recommended for production cases. 
+**NodePort** is similar to port forwarding and is not recommended for production cases. 
 
 ![image](https://user-images.githubusercontent.com/65536784/197336392-0e814ef1-8afc-41df-a55c-9ebabebd320a.png)
 
-ClusterIP allows pod to be accessible only within the node network but not from internet. 
-
-LoadBalancer is the one used for production cases, where a load balancer is created to worker nodes and traffic is directed to pods using nodeport detailed below. A node port is automatedly created, so traffic from load balancer flow via this node port and reach the pods.
+**LoadBalancer** is the one used for production cases, where a load balancer is created to worker nodes and traffic is directed to pods using nodeport detailed below. A node port is automatedly created, so traffic from load balancer flow via this node port and reach the pods.
 
 ![image](https://user-images.githubusercontent.com/65536784/197337276-346802a1-e1e6-48d3-a569-e1152f21290e.png)
 
+**ClusterIP** allows pod to be accessible only within the node network but not from internet, so it is used to access backend pod services. 
+
 ### Replicaset
-To create cluster/replica of pods.
+
+To maintain stable set of replica pods running at any given time.
 
 ### Deployment
+
 
 ### Configmap
 To store configuration/variables.

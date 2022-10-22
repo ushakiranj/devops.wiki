@@ -135,3 +135,6 @@ To store configuration/variables encrypted.
 ### Volumes
 Permanent storage like Elastic Block Storage (EBS).
 
+### Passing parameters to docker container:
+
+![image](https://user-images.githubusercontent.com/65536784/197343532-25daf254-9838-4307-bfb3-329870f12bbc.png)

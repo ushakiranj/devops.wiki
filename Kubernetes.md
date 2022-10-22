@@ -138,6 +138,20 @@ To store configuration/variables encrypted.
 
 ![image](https://user-images.githubusercontent.com/65536784/197358828-014b08bb-02ba-4d3f-b7ad-20d3e17669fb.png)
 
+### Ingress
+
+Ingress exposes HTTP and HTTPS routes from outside the cluster to services inside the cluster.
+
+![image](https://user-images.githubusercontent.com/65536784/197359390-6db924b6-c261-4076-b180-cd4d40ada709.png)
+
+**Steps involved in ingress creation**
+
+1. Create Ingress Controller
+2. Create Deployment
+3. Create Service
+4. Map network load balancer created by ingress controller to domain DNS configuration.
+5. Create ingress to route a path to above created service.
+
 ### Volumes
 Permanent storage like Elastic Block Storage (EBS).
 

@@ -136,6 +136,8 @@ Variables in config map can be accessed by pod using below:
 ### Secret
 To store configuration/variables encrypted.
 
+![image](https://user-images.githubusercontent.com/65536784/197358828-014b08bb-02ba-4d3f-b7ad-20d3e17669fb.png)
+
 ### Volumes
 Permanent storage like Elastic Block Storage (EBS).
 

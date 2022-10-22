@@ -122,6 +122,9 @@ To maintain stable set of replica pods running at any given time.
 
 ### Deployment
 
+Deployment object provides updates to pods via replica set when there is change in docker image version to be deployed.
+
+Deployment -> Replicaset -> Pod 
 
 ### Configmap
 To store configuration/variables.

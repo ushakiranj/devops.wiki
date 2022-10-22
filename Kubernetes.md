@@ -97,8 +97,20 @@ Pods inside the nodes communicate using overlay network (like VPC). Its like a g
 ![image](https://user-images.githubusercontent.com/65536784/197198935-8d54550d-0489-48d1-a81a-be94103d173b.png)
 
 ### Service
-To create a static endpoint for pod.
+Pods are mortal i..e, removed/recreated. So, IP address assigned to POD is not reliable. So, we need a static endpoint to access pods.
 
+Service object is of 3 types:
+ 1. NodePort
+ 2. ClusterIP
+ 3. LoadBalancer
+
+NodePort is similar to port forwarding and is not recommended for production cases. 
+
+![image](https://user-images.githubusercontent.com/65536784/197336392-0e814ef1-8afc-41df-a55c-9ebabebd320a.png)
+
+ClusterIP allows pod to be accessible only within the node network but not to internet. 
+
+LoadBalancer is the one used for production cases.
 
 ### Replicaset
 To create cluster/replica of pods.

@@ -20,6 +20,9 @@ To create k8s object using definition file:
 
 kubectl create -f temp/pod.yml
 
+To edit k8s object using definition file:
+kubectl apply -f temp/pod.yml
+
 ### Namespace 
 
 To get all namespaces on cluster:
@@ -40,13 +43,13 @@ To see all k8s objects on cluster:
 
 ### Pods
 
-To see all pods on a namespace:
-
-`kubectl get pod -n platform-project`
-
 To create 'nginx' pod with 'nginx1' name:
 
 `kubectl run nginx1 --image=nginx -n platform-project`
+
+To see all pods on a namespace:
+
+`kubectl get pod -n platform-project`
 
 To know detail information of the pod:
 
@@ -60,12 +63,28 @@ To delete a pod:
 
 `kubectl delete pod pod-name` 
 
-
 ### Service
 
 To see all service objects in 'platform-project' namespace:
 
 `kubectl get svc -n platform-project`
 
+To see detailed information of the service:
+
+`kubectl get svc -o yaml`
+
+`kubectl describe svc svc-name`
+
+To delete a service:
+
+`kubectl delete svc svc-name`
+
 ### Replicaset
 
+### Deployment
+
+### ConfigMap
+
+### Secret
+
+### Ingress

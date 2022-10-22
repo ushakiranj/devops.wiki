@@ -110,9 +110,11 @@ NodePort is similar to port forwarding and is not recommended for production cas
 
 ![image](https://user-images.githubusercontent.com/65536784/197336392-0e814ef1-8afc-41df-a55c-9ebabebd320a.png)
 
-ClusterIP allows pod to be accessible only within the node network but not to internet. 
+ClusterIP allows pod to be accessible only within the node network but not from internet. 
 
-LoadBalancer is the one used for production cases.
+LoadBalancer is the one used for production cases, where a load balancer is created to worker nodes and traffic is directed to pods using nodeport detailed below. A node port is automatedly created, so traffic from load balancer flow via this node port and reach the pods.
+
+![image](https://user-images.githubusercontent.com/65536784/197337276-346802a1-e1e6-48d3-a569-e1152f21290e.png)
 
 ### Replicaset
 To create cluster/replica of pods.

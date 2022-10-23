@@ -43,7 +43,22 @@ Since, the end user certificate is signed by the intermediate certificate privat
 
 Certificate -> Hash -> Encrypt the hash using RSA private key
 
-## SSL/TLS
+## Certificate Generation:
+
+Free Certificates can be generated using letsencrypt CA. However, these certificates are valid only for 3 months and these are just domain validated certificates. If we want longer valid certificates, we need to go with paid certification authority like Godaddy etc.
+
+## Certbot
+
+Certbot allows to renew letsencrypt certificates automatedly based on validity of the certificates.
+
+**Installation:**
+https://certbot.eff.org/instructions?ws=nginx&os=ubuntubionic
+
+Certbot is installed to /etc/letsencrypt and live certificates are placed under /etc/letsencrypt/live/<domain-name>. Similarly, certificate renewal configuration is placed under /etc/letsencrypt/renewal/<domain-name>.conf
+
+Auto renewal at 30 days prior to certificate expiry is handled via cron job /etc/cron.d/certbot . 
+
+## TLS
 
 Certificates are independent of encryption protocol (i..e, SSL, TLS) used. 
 

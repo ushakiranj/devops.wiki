@@ -1,3 +1,9 @@
+## Timezone settings
+
+timedatectl list-timezones
+
+sudo timedatectl set-timezone Europe/Helsinki
+
 ## Vagrant
 
 Install Vagrant on windows using exe file.
@@ -30,11 +36,13 @@ To power off the VM:
 
 `vagrant up`
 
+`vagrant ssh`
+
 ## Minikube
 
 choco install minikube kubernetes-cli -y
 
-minikube start
+minikube start --memory 3072 --cpus 2 --vm-driver=virtualbox
 
 kubectl apply -f pod.yml
 

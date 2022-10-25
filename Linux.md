@@ -2,7 +2,7 @@
 
 Install Vagrant on windows using exe file.
 
-https://app.vagrantup.com/boxes/search
+https://developer.hashicorp.com/vagrant/docs/cli
 
 To see all vagrant VMs running:
  

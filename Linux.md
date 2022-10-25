@@ -6,7 +6,7 @@ https://app.vagrantup.com/boxes/search
 
 To see all vagrant VMs running:
  
-vagrant global-status --prune
+`vagrant global-status --prune`
 
 **CentOS**
 

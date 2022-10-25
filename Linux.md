@@ -1,4 +1,4 @@
-# Vagrant
+## Vagrant
 
 Install Vagrant on windows using exe file.
 
@@ -29,3 +29,13 @@ To power off the VM:
 `vagrant init ubuntu/focal64`
 
 `vagrant up`
+
+## Minikube
+
+choco install minikube kubernetes-cli -y
+
+minikube start
+
+kubectl apply -f pod.yml
+
+minikube stop

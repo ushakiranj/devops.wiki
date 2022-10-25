@@ -52,6 +52,10 @@ To access containers inside pod:
 
 `kubectl exec --stdin --tty pod-name -- /bin/sh`
 
+`kubectl exec -i -t my-pod --container main-app -- /bin/bash`
+
+**Example:**
+
 `kubectl exec -i -t keycloak-0  -n keycloak -- /bin/bash`
 
 To see all pods on a namespace:

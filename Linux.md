@@ -4,6 +4,10 @@ Install Vagrant on windows using exe file.
 
 https://app.vagrantup.com/boxes/search
 
+To see all vagrant VMs running:
+ 
+vagrant global-status --prune
+
 **CentOS**
 
 `vagrant init centos/7`

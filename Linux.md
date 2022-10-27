@@ -4,6 +4,12 @@ timedatectl list-timezones
 
 sudo timedatectl set-timezone Europe/Helsinki
 
+## Git Hacks
+
+To avoid adding carriage return characters at end of the lines:
+ 
+git config --global core.whitespace cr-at-eol
+
 ## Vagrant
 
 Install Vagrant on windows using exe file.
@@ -43,6 +49,10 @@ To power off the VM:
 choco install minikube kubernetes-cli -y
 
 minikube start --memory 3072 --cpus 2 --vm-driver=virtualbox
+
+minikube ssh
+
+ssh -i /c/Users/Ushakiran/.minikube/machines/minikube/id_rsa docker@192.168.59.100
 
 kubectl apply -f pod.yml
 

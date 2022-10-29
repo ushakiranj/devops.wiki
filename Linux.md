@@ -1,3 +1,21 @@
+## SSH config
+
+In order for ansible to connect to the different hosts, it uses SSH. We use a different SSH key pair for each Agnet region. All the SSH key pairs must be loaded into an SSH agent before being able to launch any ansible command.
+
+Following is a simple command to launch ssh-agent and add your keys, however, one should use a [more sophisticated version](https://gist.github.com/nf3/2e93279cd63e8f0c7aaa93d3d6f44aec) in order to launch it at session start and avoid stacking of orphan agent processes on the management host.
+
+```shell
+eval $(ssh-agent)
+ssh-add ~/region1/id_rsa
+ssh-add ~/region2/id_rsa
+```
+
+It is possible to verify that all the keys are loaded into the agent by typing
+
+```shell
+ssh-add -L
+```
+
 ## Timezone settings
 
 timedatectl list-timezones

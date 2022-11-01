@@ -16,10 +16,67 @@ It is possible to verify that all the keys are loaded into the agent by typing
 ssh-add -L
 ```
 
-To remove ssh-agent and associated keys:
+**.activate-ssh-agent**
+
 ```shell
-export SSH_AGENT_PID=2718161
-eval `/usr/bin/ssh-agent -k`
+#! /bin/bash
+# Manage ssh-agent sessions
+env=~/.ssh/agent.env
+
+# Note: Don't bother checking SSH_AGENT_PID. It's not used
+#       by SSH itself, and it might even be incorrect
+#       (for example, when using agent-forwarding over SSH).
+
+agent_is_running() {
+    if [ "$SSH_AUTH_SOCK" ]; then
+        # ssh-add returns:
+        #   0 = agent running, has keys
+        #   1 = agent running, no keys
+        #   2 = agent not running
+        ssh-add -l >/dev/null 2>&1 || [ $? -eq 1 ]
+    else
+        false
+    fi
+}
+
+agent_has_keys() {
+    ssh-add -l >/dev/null 2>&1
+}
+
+agent_load_env() {
+    . "$env" >/dev/null
+}
+
+agent_start() {
+    (umask 077; ssh-agent >"$env")
+    . "$env" >/dev/null
+}
+
+if ! agent_is_running; then
+    agent_load_env
+fi
+
+# if your keys are not stored in ~/.ssh/id_rsa or ~/.ssh/id_dsa, you'll need
+# to paste the proper path after ssh-add
+if ! agent_is_running; then
+    agent_start
+    ssh-add ~/.ssh/dev-1/region1/id_rsa
+    ssh-add ~/.ssh/qa-1/region1/id_rsa
+elif ! agent_has_keys; then
+    ssh-add ~/.ssh/dev-1/region1/id_rsa
+    ssh-add ~/.ssh/qa-1/region1/id_rsa
+fi
+
+unset env
+```
+To remove ssh-agent and associated keys:
+
+**.terminate-ssh-agent**
+```shell
+#! /bin/bash
+if [ "$SSH_AGENT_PID" != "" ]; then
+   eval `/usr/bin/ssh-agent -k`
+fi
 ```
 
 ## Timezone settings

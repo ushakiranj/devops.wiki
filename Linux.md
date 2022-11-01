@@ -16,6 +16,12 @@ It is possible to verify that all the keys are loaded into the agent by typing
 ssh-add -L
 ```
 
+To remove ssh-agent and associated keys:
+```shell
+export SSH_AGENT_PID=2718161
+eval `/usr/bin/ssh-agent -k`
+```
+
 ## Timezone settings
 
 timedatectl list-timezones

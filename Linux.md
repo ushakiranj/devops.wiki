@@ -78,7 +78,12 @@ if [ "$SSH_AGENT_PID" != "" ]; then
    eval `/usr/bin/ssh-agent -k`
 fi
 ```
+## Keyboard Layout Change
 
+**Ubuntu**
+```shell
+sudo dpkg-reconfigure keyboard-configuration
+```
 ## Timezone settings
 
 timedatectl list-timezones

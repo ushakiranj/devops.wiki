@@ -13,6 +13,8 @@ Swift -> S3 (Object storage)
 
 Network, Subnet, Port, Floating IP, Router, Security Group, Firewall, VPN -> VPC, ELB, Route 53 DNS
 
+Heat -> EKS
+
 ### Commands 
 To list openstack services active:
 ```shell

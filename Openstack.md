@@ -16,6 +16,11 @@ Network, Subnet, Port, Floating IP, Router, Security Group, Firewall, VPN -> VPC
 Heat -> EKS
 
 ### Commands 
+
+Syntax
+```shell
+openstack <global-options> <object> <action> <arguments>
+```
 To list openstack services active:
 ```shell
 openstack service list

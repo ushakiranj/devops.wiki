@@ -90,6 +90,12 @@ timedatectl list-timezones
 
 sudo timedatectl set-timezone Europe/Helsinki
 
+## Public IP Address
+
+To know public IP address:
+
+curl ifconfig.me
+
 ## Git Hacks
 
 To avoid adding carriage return characters at end of the lines:
